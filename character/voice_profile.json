@@ -1,0 +1,20 @@
+{
+  "_doc": "ElevenLabs voice configuration. Locked per persona. Fill voice_id once you've picked one in the ElevenLabs library or cloned a custom voice. Do not change voice_id after Phase 2 starts.",
+  "provider": "elevenlabs",
+  "voice_id": "REPLACE_WITH_ELEVENLABS_VOICE_ID",
+  "model_id": "eleven_turbo_v2_5",
+  "voice_settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.85,
+    "style": 0.30,
+    "use_speaker_boost": true
+  },
+  "output_format": "mp3_44100_128",
+  "pronunciation_overrides": {
+    "PPL": "P P L",
+    "ORM": "O R M",
+    "RPE": "R P E",
+    "FastAPI": "Fast A P I",
+    "PostgreSQL": "Postgres Q L"
+  }
+}
